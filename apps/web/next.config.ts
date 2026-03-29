@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
 
-const next_config: NextConfig = {};
+const nextConfig: NextConfig = {};
 
-export default next_config;
+export default nextConfig;

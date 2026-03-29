@@ -6,3 +6,23 @@ captures/
 .idea/
 *.iml
 docs/
+
+# Node.js / Turborepo
+node_modules/
+.turbo/
+apps/web/.next/
+apps/web/out/
+apps/web/.env.local
+apps/web/.env.development.local
+apps/web/.env.test.local
+apps/web/.env.production.local
+
+# Flutter
+apps/mobile/.dart_tool/
+apps/mobile/.flutter-plugins
+apps/mobile/.flutter-plugins-dependencies
+apps/mobile/pubspec.lock
+apps/mobile/android/local.properties
+apps/mobile/android/.gradle/
+apps/mobile/ios/Pods/
+apps/mobile/ios/.symlinks/
